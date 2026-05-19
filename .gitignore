@@ -1,0 +1,22 @@
+# Secret files
+*.pem
+*.key
+*.env
+
+# Logs
+*.log
+
+# Terraform
+*.tfstate
+
+# OS files
+Thumbs.db
+
+# Python
+__pycache__/
+
+# Node modules
+node_modules/
+
+# Secrets
+secrets.txt
