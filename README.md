@@ -149,8 +149,8 @@ git pull
 \## Project Goal
 
 
-The goal of this repository is to track my cloud and DevOps engineering hands-on projects and practice.
 
+The goal of this repository is to document my practical DevOps, AWS, Linux, Docker, and GitHub learning journey.
 
 
 \---
