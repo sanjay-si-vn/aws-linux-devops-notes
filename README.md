@@ -149,8 +149,7 @@ git pull
 \## Project Goal
 
 
-
-The goal of this repository is to document my hands-on learning journey toward becoming a DevOps / Cloud Engineer.
+The goal of this repository is to track my cloud and DevOps engineering hands-on projects and practice.
 
 
 
