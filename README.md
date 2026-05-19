@@ -150,8 +150,7 @@ git pull
 
 
 
-The goal of this repository is to document my hands-on learning journey toward becoming a DevOps / Cloud Engineer.
-
+The goal of this repository is to document my practical DevOps, AWS, Linux, Docker, and GitHub learning journey.
 
 
 \---
